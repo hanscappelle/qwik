@@ -9,6 +9,10 @@ Source code can be found at: https://github.com/hanscappelle/qwik
 
 ## Version History
 
+### 0.2.0
+
+- update target SDK to 36 for Google requirements
+
 ### 0.1.2
 
 - fix error in zone for power training
